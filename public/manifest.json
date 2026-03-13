@@ -1,6 +1,9 @@
 {
   "short_name": "Domain Parked",
   "name": "Domain Parked",
+
+  "display": "browser",
+
   "icons": [
     {
       "src": "favicon.ico",
@@ -18,8 +21,9 @@
       "sizes": "512x512"
     }
   ],
+
   "start_url": ".",
-  "display": "standalone",
+
   "theme_color": "#000000",
   "background_color": "#ffffff"
 }
